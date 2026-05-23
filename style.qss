@@ -1,0 +1,388 @@
+/* SmartPDFChat - Modern Dark Theme */
+
+/* Global Styles */
+QWidget {
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Login Dialog Styles */
+QWidget#loginDialog {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #0a0e18,
+        stop:0.4 #1a1f35,
+        stop:0.6 #0f1420,
+        stop:1 #050709);
+}
+
+QFrame#loginCard {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 32px 24px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+QFrame#signInCard {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 32px 24px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+QLabel#loginTitle {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+QLabel#signInTitle {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+QLabel#loginSubtitle {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+QLineEdit#authField {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 16px 20px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    selection-background-color: rgba(30, 41, 59, 0.2);
+}
+
+QLineEdit#authField:focus {
+    border-color: #4f8ef7;
+    background-color: rgba(255, 255, 255, 0.15);
+    outline: none;
+}
+
+QPushButton#primaryButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #1e293b,
+        stop:1 #0f172a1);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+QPushButton#primaryButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #0f172a1,
+        stop:1 #1e3a8a);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(30, 41, 59, 0.3);
+}
+
+QPushButton#primaryButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #1e3a8a,
+        stop:1 #0f172a1);
+    transform: translateY(0px);
+    box-shadow: 0 2px 8px rgba(30, 41, 59, 0.4);
+}
+
+QPushButton#secondaryButton {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 16px 32px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+QPushButton#secondaryButton:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #1e293b;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+QPushButton#linkButton {
+    background: transparent;
+    color: #4f8ef7;
+    border: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+QPushButton#linkButton:hover {
+    color: #3b7fd7;
+}
+
+QLabel#authError {
+    color: #ef4444;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* Robot Image Styles */
+QLabel#robotLabel {
+    background-color: rgba(30, 41, 59, 0.1);
+    border-radius: 12px;
+    padding: 8px;
+}
+
+/* Welcome Widget Styles */
+QWidget#welcomeRoot {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #0a0e18,
+        stop:0.3 #1a1f2e,
+        stop:0.7 #2d3748,
+        stop:1 #0a0e18);
+}
+
+QLabel#welcomeTitle {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-align: center;
+}
+
+QLabel#welcomeSubtitle {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+}
+
+QPushButton#welcomePrimaryButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #1e293b,
+        stop:1 #0f172a1);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    padding: 18px 40px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    min-height: 60px;
+}
+
+QPushButton#welcomePrimaryButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #0f172a1,
+        stop:1 #1e3a8a);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(30, 41, 59, 0.4);
+}
+
+QPushButton#welcomePrimaryButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #1e3a8a,
+        stop:1 #0f172a1);
+    transform: translateY(0px);
+    box-shadow: 0 4px 16px rgba(30, 41, 59, 0.5);
+}
+
+/* Chat Widget Styles */
+QWidget#chatRoot {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #0a0e18,
+        stop:0.3 #1a1f2e,
+        stop:0.7 #2d3748,
+        stop:1 #0a0e18);
+}
+
+QLabel#chatTitle {
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+}
+
+QLabel#chatSubtitle {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 12px;
+}
+
+QFrame#chatHistoryFrame {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+}
+
+QTextBrowser#chatHistory {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: none;
+    color: rgba(235, 237, 246, 0.92);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+QTextBrowser#chatHistory QScrollBar:vertical {
+    width: 8px;
+    background: transparent;
+}
+
+QTextBrowser#chatHistory QScrollBar::handle:vertical {
+    background-color: rgba(255, 255, 255, 0.18);
+    border-radius: 4px;
+    min-height: 40px;
+}
+
+QFrame#chatComposerFrame {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+}
+
+QPlainTextEdit#chatComposer {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 10px 12px;
+    color: rgba(235, 237, 246, 0.95);
+    font-size: 14px;
+    selection-background-color: rgba(108, 92, 231, 0.45);
+}
+
+QPlainTextEdit#chatComposer:focus {
+    border-color: #1e293b;
+    background-color: rgba(255, 255, 255, 0.08);
+    outline: none;
+}
+
+QPushButton#chatGhostButton {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: rgba(235, 237, 246, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 10px 12px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+QPushButton#chatGhostButton:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+    border-color: rgba(255, 255, 255, 0.16);
+}
+
+QPushButton#chatGhostButton:pressed {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Sign Up Widget Styles */
+QWidget#signupWidget {
+    background-color: white;
+}
+
+
+/* ── Fond global : dégradé bleu nuit ───────────────────────────────── */
+QWidget#loginDialog {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+        stop:0 #080f28,
+        stop:0.5 #0d1b4b,
+        stop:1 #080f28);
+}
+
+QWidget#heroPanel, QWidget#formPanel {
+    background: transparent;
+}
+
+/* ── Carte centrale : Dark Mode (Léger contraste avec le fond) ─────── */
+QFrame#loginCard {
+    background-color: #111e52;
+    border: 1px solid #1f3377;
+    border-radius: 20px;
+}
+
+/* ── Titre (Blanc éclatant) ─────────────────────────────────────────── */
+QLabel#loginTitle {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ── Champs de saisie (Dark Inputs) ────────────────────────────────── */
+QLineEdit#authField {
+    background-color: #0b1437;
+    border: 1.5px solid #1f3377;
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #ffffff;
+    selection-background-color: #4f8ef7;
+}
+
+QLineEdit#authField:focus {
+    border-color: #4f8ef7;
+    background-color: #0d1b4b;
+}
+
+QLineEdit#authField::placeholder {
+    color: #637cb1;
+}
+
+/* ── Bouton principal (Login) : Bleu éclatant ───────────────────────── */
+QPushButton#primaryButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #4f8ef7,
+        stop:1 #3a6fe0);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 32px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+QPushButton#primaryButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #5f9bff,
+        stop:1 #4a7ff0);
+}
+
+QPushButton#primaryButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #3a6fe0,
+        stop:1 #2a5bc8);
+}
+
+/* ── Bouton secondaire (Sign Up) ────────────────────────────────────── */
+QPushButton#secondaryButton {
+    background: transparent;
+    color: #4f8ef7;
+    border: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+QPushButton#secondaryButton:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* ── Message d'erreur ───────────────────────────────────────────────── */
+QLabel#authError {
+    color: #ff6b6b;
+    font-size: 12px;
+    background-color: #241424;
+    border: 1px solid #4a1d1d;
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+QLabel#robotLabel {
+    background: transparent;
+}

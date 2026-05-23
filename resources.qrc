@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>style.qss</file>
+        <file>assets/chatbot.svg</file>
+        <file>robot.png</file>
+    </qresource>
+</RCC>
